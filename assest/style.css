@@ -1,0 +1,236 @@
+@import url("https://fonts.googleapis.com/css?family=Raleway:300,400,700");
+@import url("https://fonts.googleapis.com/css?family=Metal+Mania");
+
+@font-face {
+  font-family: "Booter - Zero Zero";
+  src: url("./Fonts/Booter - Zero Zero.woff") format("woff"),
+    url("./Fonts/Booter - Zero Zero.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: Releway;
+  color: #777;
+}
+.band-name-large {
+  font-size: 10em;
+}
+html,
+body {
+  padding: 0px;
+  margin: 0px;
+}
+
+.cart-row:last-child .cart-column {
+  border: none;
+}
+img.cart-item-image {
+  border-radius: 5px;
+  border: none;
+  width: 74px;
+}
+
+.cart-row {
+  display: flex;
+}
+.cart-quantity {
+  width: 40%;
+  display: flex;
+  justify-content: space-between;
+}
+element.style {
+  padding-left: 187px;
+  flex-grow: 1;
+}
+.cart-quantity-input {
+  height: 34px;
+  width: 50px;
+  border-radius: 5px;
+  border: 1px solid #56ccf2;
+  background-color: #eee;
+  color: #333;
+  padding: 0;
+  text-align: center;
+  font-size: 1.2em;
+  margin-right: 25px;
+}
+button.btn.btn-danger.btn-remove {
+  cursor: pointer;
+  border: none;
+  color: white;
+  background-color: #56ccf2;
+  padding: 9px 19px;
+  font-size: 15px;
+  border-radius: 5px;
+}
+h1.main-div-h1 {
+  text-align: center;
+  font-size: xx-large;
+  font-style: italic;
+}
+.cart-column {
+  font-size: 25px;
+  width: 27%;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid black;
+  margin-right: 1.5em;
+  padding-bottom: 10px;
+  margin-top: 10px;
+}
+#container {
+  max-width: 900px;
+
+  margin: 0px auto;
+}
+/* #container-1 {
+  max-width: 900px;
+
+  margin: 0px auto;
+} */
+.main-header {
+  background-color: rgba(0, 0, 0, 0.6);
+  /* padding-bottom: 25px; */
+  background-blend-mode: multiply;
+  background-size: cover;
+  background-image: url(./pic/Header\ Background.jpg);
+}
+
+.main-ul ul li {
+  font-size: 26px;
+  display: inline;
+}
+
+.main-ul {
+  padding: 10px 0px;
+  border-bottom: 1px solid #fff;
+  text-align: center;
+}
+.main-ul ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+.padding {
+  padding: 0px 87px;
+}
+.band-name {
+  font-family: "Booter - Zero Zero";
+  font-weight: 200;
+  font-style: oblique;
+  font-weight: normal;
+  text-align: center;
+  color: white;
+  font-size: 145px;
+  margin-top: 31px;
+}
+.main-div {
+  margin: 30px;
+}
+.main-divs {
+  justify-content: space-around;
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+}
+h1.\'main-div-h1 {
+  padding: 10px;
+  text-transform: uppercase;
+  font-weight: 100;
+  text-align: center;
+  font-size: 26px;
+}
+.main-div-price {
+  margin: 10px 9px;
+  display: flex;
+  justify-content: space-between;
+}
+span.span-price {
+  font-weight: 600;
+  font-size: 25px;
+}
+button.shop-item-button {
+  cursor: pointer;
+  border: none;
+  color: white;
+  background-color: #56ccf2;
+  padding: 9px 19px;
+  font-size: 12px;
+  border-radius: 5px;
+}
+.picture {
+  margin-bottom: 30px;
+  font-style: oblique;
+  padding-top: 21px;
+  color: #333;
+  text-transform: uppercase;
+  text-align: center;
+  font-size: 40px;
+}
+.second-section-main {
+  display: flex;
+  justify-content: space-between;
+  font-size: x-large;
+}
+.second-section-main-h1 {
+  font-size: 20px;
+  width: 168px;
+  border-bottom: 1px solid;
+  padding-bottom: 11px;
+}
+
+.second-section-main-h1 {
+  width: 168px;
+  border-bottom: 1px solid;
+  padding-bottom: 11px;
+}
+.second-section-main-total {
+  text-align: end;
+  font-size: x-large;
+  padding-top: 11px;
+}
+
+button.second-section-button {
+  cursor: pointer;
+  margin: 50px auto 75px auto;
+  display: block;
+  background-color: #56ccf2;
+  text-align: center;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  font-size: 22px;
+  padding: 13px;
+}
+section.second-section {
+  padding-top: 37px;
+}
+.main-footer {
+  background-color: #56ccf2;
+  display: flex;
+}
+.main-footer-ul li {
+  display: inline;
+}
+.main-footer {
+  font-style: oblique;
+  color: white;
+  font-size: 26px;
+  justify-content: space-evenly;
+  background-color: #56ccf2;
+  display: flex;
+  padding: 12px;
+}
+li.gap {
+  padding: 0px 33px;
+}
+h2.main-footer-h2 {
+  color: #fff;
+  align-items: center;
+  display: flex;
+}
+.main-footer-ul li img {
+  width: 41px;
+}
